@@ -8,7 +8,7 @@ An end-to-end Excel analysis of ~548,000 used-vehicle sales records: data cleani
 
 **Tools**: Microsoft Excel (formulas, filters, Find & Replace, pivot tables, pivot charts)
 
-**Data**: [Vehicle Sales Data by Syed Anwar on Kaggle]([ADD-KAGGLE-LINK-HERE](https://www.kaggle.com/datasets/syedanwarafridi/vehicle-sales-data)). See the dataset page for its license.
+**Data**: [Vehicle Sales Data by Syed Anwar on Kaggle](https://www.kaggle.com/datasets/syedanwarafridi/vehicle-sales-data). See the dataset page for its license.
 
 **Period covered:** Dec 16, 2014 – Jul 21, 2015
 
