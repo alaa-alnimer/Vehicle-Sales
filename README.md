@@ -1,5 +1,5 @@
 
-Vehicle Sales Analysis: Excel Dashboard
+# Vehicle Sales Analysis: Excel Dashboard
 
 An end-to-end Excel analysis of ~548,000 used-vehicle sales records: data cleaning, outlier handling, pivot tables and an interactive-style dashboard that answers what sold, when, and at what price compared with market value.
 
