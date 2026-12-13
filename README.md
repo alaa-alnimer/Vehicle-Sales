@@ -3,12 +3,14 @@
 
 An end-to-end Excel analysis of ~548,000 used-vehicle sales records: data cleaning, outlier handling, pivot tables and an interactive-style dashboard that answers what sold, when, and at what price compared with market value.
 
-![Vehicle Sales Dashboard]<img width="1173" height="801" alt="dashboard" src="https://github.com/user-attachments/assets/8e0405d1-fc40-481d-96bd-7efdccf0267e" />
+<img width="1173" height="801" alt="dashboard" src="https://github.com/user-attachments/assets/8e0405d1-fc40-481d-96bd-7efdccf0267e" />
 
 
 **Tools**: Microsoft Excel (formulas, filters, Find & Replace, pivot tables, pivot charts)
 
 **Data**: [Vehicle Sales Data by Syed Anwar on Kaggle](https://www.kaggle.com/datasets/syedanwarafridi/vehicle-sales-data). See the dataset page for its license.
+
+The raw dataset is available on Kaggle (link above). The Excel workbook is too large to host on GitHub, so every cleaning step needed to reproduce the results is documented below.
 
 **Period covered:** Dec 16, 2014 – Jul 21, 2015
 
@@ -124,9 +126,3 @@ Headline numbers: **548,048** sales records, **$13,704** average selling price, 
 
 ---
 
-## Files
-
-- <img width="1173" height="801" alt="dashboard" src="https://github.com/user-attachments/assets/987f5bbd-efc7-4401-9ec4-4567492b78ba" />`: dashboard screenshot
-
-
-The full raw dataset is not included because of its size. Download it from Kaggle (link above).
